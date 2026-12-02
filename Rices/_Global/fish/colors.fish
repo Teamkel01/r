@@ -1,0 +1,1 @@
+/home/koshki/Downloads/r-main/Rices/GrayShip/fish/colors.fish
