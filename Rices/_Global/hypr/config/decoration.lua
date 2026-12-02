@@ -1,1 +1,1 @@
-/home/koshki/Downloads/r-main/Rices/GrayShip/hypr/decoration.lua
+/home/koshki/Downloads/r-main/Rices/MatteReimu/hypr/decoration.lua

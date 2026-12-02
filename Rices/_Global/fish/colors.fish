@@ -1,1 +1,1 @@
-/home/koshki/Downloads/r-main/Rices/GrayShip/fish/colors.fish
+/home/koshki/Downloads/r-main/Rices/MatteReimu/fish/colors.fish
